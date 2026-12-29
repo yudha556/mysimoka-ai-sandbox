@@ -1,0 +1,32 @@
+[
+  {
+    "child_id": "CH-001",
+    "parent_id": "P-001",
+    "name_masked": "Siswa A",
+    "history": [
+      {
+        "date": "2026-10-15",
+        "height_cm": 122.5,
+        "weight_kg": 23.1,
+        "imt_u": "Gizi Baik",
+        "tb_u": "Normal",
+        "bb_u": "Berat Badan Normal"
+      }
+    ]
+  },
+  {
+    "child_id": "CH-002",
+    "parent_id": "P-002",
+    "name_masked": "Siswa B",
+    "history": [
+      {
+        "date": "2026-10-15",
+        "height_cm": 110.2,
+        "weight_kg": 18.4,
+        "imt_u": "Gizi Kurang",
+        "tb_u": "Pendek (Risiko Stunting)",
+        "bb_u": "Berat Badan Kurang"
+      }
+    ]
+  }
+]
