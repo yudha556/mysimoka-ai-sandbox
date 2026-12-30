@@ -2,8 +2,19 @@
   {
     "child_id": "CH-001",
     "parent_id": "P-001",
+    "full_name_private": "Budi Santoso",
     "name_masked": "Siswa A",
+    "school": "SD Muhammadiyah Bendo",
+    "grade": "Kelas 2",
     "history": [
+      {
+        "date": "2026-07-15",
+        "height_cm": 120.8,
+        "weight_kg": 22.4,
+        "imt_u": "Gizi Baik",
+        "tb_u": "Normal",
+        "bb_u": "Berat Badan Normal"
+      },
       {
         "date": "2026-10-15",
         "height_cm": 122.5,
@@ -17,8 +28,19 @@
   {
     "child_id": "CH-002",
     "parent_id": "P-002",
+    "full_name_private": "Siti Rahmawati",
     "name_masked": "Siswa B",
+    "school": "SD Muhammadiyah Bendo",
+    "grade": "Kelas 2",
     "history": [
+      {
+        "date": "2026-07-15",
+        "height_cm": 109.5,
+        "weight_kg": 18.0,
+        "imt_u": "Gizi Kurang",
+        "tb_u": "Pendek (Risiko Stunting)",
+        "bb_u": "Berat Badan Kurang"
+      },
       {
         "date": "2026-10-15",
         "height_cm": 110.2,

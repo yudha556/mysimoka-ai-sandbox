@@ -4,10 +4,15 @@
   "scripts": {
     "dev": "tsx watch src/index.ts",
     "build": "tsc",
-    "start": "node dist/index.js"
+    "typecheck": "tsc --noEmit",
+    "start": "node dist/index.js",
+    "ingest": "tsx src/scripts/ingest-sop.ts",
+    "eval": "tsx src/scripts/eval-runner.ts",
+    "chat": "tsx src/scripts/chat-cli.ts"
   },
   "dependencies": {
     "@hono/node-server": "^2.1.4",
+    "@huggingface/transformers": "^4.4.0",
     "@opencode/sdk": "^2.7.0",
     "@supabase/supabase-js": "^2.109.0",
     "dotenv": "^18.0.10",
